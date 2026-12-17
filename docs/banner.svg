@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect width="1200" height="300" fill="#2a1626"/>
+  <g transform="rotate(-18 1066 150)">
+    <path d="M 986 84 L 1096 84 L 1146 134 L 1146 216 L 986 216 Z" fill="none" stroke="#ff8a75" stroke-width="12" stroke-linejoin="round"/>
+    <circle cx="1014" cy="112" r="13" fill="none" stroke="#ffffff" stroke-width="9"/>
+    <rect x="1006" y="150" width="10" height="44" fill="#ffffff"/>
+    <rect x="1024" y="150" width="5" height="44" fill="#ff8a75"/>
+    <rect x="1036" y="150" width="13" height="44" fill="#ffffff"/>
+    <rect x="1056" y="150" width="5" height="44" fill="#ffffff"/>
+    <rect x="1068" y="150" width="9" height="44" fill="#ff8a75"/>
+    <rect x="1084" y="150" width="5" height="44" fill="#ffffff"/>
+    <rect x="1096" y="150" width="12" height="44" fill="#ffffff"/>
+  </g>
+  <text x="60" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#ffffff" letter-spacing="5">PRICE ACCURACY</text>
+  <text x="64" y="205" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#ff8a75">Prix en Rayon Prouvé: shelf, flyer and till agree</text>
+  <text x="64" y="252" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.65">Ovia Inc</text>
+</svg>

@@ -1,0 +1,4 @@
+chain,claim_id,store,sku,claim_date,amount,status
+Marché Verger,CLM-201,Sherbrooke,SKU-002,2027-01-08,4.29,paid
+Marché Verger,CLM-202,Sherbrooke,SKU-001,2027-01-09,5.99,paid
+Marché Verger,CLM-203,Longueuil,SKU-012,2027-01-15,5.29,paid

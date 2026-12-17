@@ -1,0 +1,13 @@
+chain,capture_id,store,sku,shelf_price,capture_date,photo_ref
+Marché Verger,C-01,Laval,SKU-001,5.99,2027-01-07,PH-LAV-0107-01
+Marché Verger,C-02,Laval,SKU-003,4.19,2027-01-07,PH-LAV-0107-02
+Marché Verger,C-03,Laval,SKU-003,3.49,2027-01-09,PH-LAV-0109-01
+Marché Verger,C-04,Longueuil,SKU-005,6.49,2027-01-08,PH-LON-0108-01
+Marché Verger,C-05,Sherbrooke,SKU-009,7.99,2027-01-08,PH-SHE-0108-01
+Marché Verger,C-06,Sherbrooke,SKU-004,3.29,2027-01-15,PH-SHE-0115-01
+Marché Verger,C-07,Sherbrooke,SKU-002,4.29,2027-01-07,PH-SHE-0107-01
+Marché Verger,C-08,Longueuil,SKU-001,5.99,2027-01-07,PH-LON-0107-01
+Marché Verger,C-09,Laval,SKU-010,4.49,2027-01-08,PH-LAV-0108-01
+Marché Verger,C-10,Sherbrooke,SKU-011,6.49,2027-01-09,PH-SHE-0109-01
+Marché Verger,C-11,Longueuil,SKU-012,5.29,2027-01-10,PH-LON-0110-01
+Marché Verger,C-12,Laval,SKU-006,5.99,2027-01-13,PH-LAV-0113-01

@@ -1,0 +1,13 @@
+chain,sku,description,flyer_price,regular_price,flyer_start,flyer_end,store_scope
+Marché Verger,SKU-001,Café moulu 340 g,5.99,7.49,2027-01-07,2027-01-13,all
+Marché Verger,SKU-002,Lait 2 pour cent 2 L,4.29,4.89,2027-01-07,2027-01-13,all
+Marché Verger,SKU-003,Oeufs bruns 12,3.49,4.19,2027-01-07,2027-01-13,all
+Marché Verger,SKU-004,Pain tranché 675 g,2.79,3.29,2027-01-07,2027-01-13,all
+Marché Verger,SKU-005,Cheddar fort 400 g,6.99,8.49,2027-01-07,2027-01-13,all
+Marché Verger,SKU-006,Poulet entier au kg,5.49,6.99,2027-01-07,2027-01-13,all
+Marché Verger,SKU-007,Jus d'orange 1.89 L,3.99,4.99,2027-01-07,2027-01-13,all
+Marché Verger,SKU-008,Pâtes spaghetti 900 g,1.79,2.49,2027-01-07,2027-01-13,all
+Marché Verger,SKU-009,Miel pur 500 g,7.99,9.49,2027-01-07,2027-01-13,Laval; Longueuil
+Marché Verger,SKU-010,Confiture de fraises 375 ml,4.49,5.29,2027-01-07,2027-01-13,all
+Marché Verger,SKU-011,Riz basmati 2 kg,6.49,7.99,2027-01-07,2027-01-13,all
+Marché Verger,SKU-012,Thé vert 100 sachets,5.29,6.29,2027-01-07,2027-01-13,all
